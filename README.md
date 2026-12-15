@@ -1,4 +1,4 @@
-# Artificial Pancreas Simulation: Classic PID vs. Fuzzy Logic Controller
+# Insulin delivey: Classic PID vs. Fuzzy Logic Controller
 
 A Python biomedical control simulation project comparing a **Classic PID Controller** and a **Mamdani Fuzzy Logic Controller** (`scikit-fuzzy`) for closed-loop insulin delivery in a Type 1 Diabetes Mellitus (T1DM) patient modeled using the **Bergman Minimal Model**.
 
